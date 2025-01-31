@@ -8,10 +8,9 @@ TA will act as the customer for the next meeting
 * Will be informal, (don't need to prepare any slides or anything)
 
 #### Marking:
-* Before deadline (midnight probably)
-    * TA will browse (will send his GitHub username)
+* Before deadline (midnight probably), TA will browse (will send his GitHub username)
     * Will look at how many lines (contributions by users)
-    * As long as nobody complains
+    * As long as nobody complains that others aren't working
 
 ## Group meeting:
 
