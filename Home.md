@@ -1,1 +1,3 @@
-Welcome to the SOEN341-proj wiki!
+## Meeting notes
+
+Here is where we keep track of our meeting notes
