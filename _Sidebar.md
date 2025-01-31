@@ -1,4 +1,3 @@
-- [Home](Home)
-- [Meeting Notes](Meeting-notes)
+- [Meeting Notes](Home)
   - [January 26, 2025](jan-26)
   - [January 29, 2025](jan-29)
