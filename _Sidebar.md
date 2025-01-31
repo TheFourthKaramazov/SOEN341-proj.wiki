@@ -1,4 +1,4 @@
 - [Home](Home)
 - [Meeting Notes](Meeting-notes)
-  - [January 26, 2025](jan-26.md)
-  - [January 26, 2025](jan-29.md)
+  - [January 26, 2025](jan-26)
+  - [January 29, 2025](jan-29)
