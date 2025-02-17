@@ -40,7 +40,7 @@ sqlite3 app/backend/database.db
 
 
 * Quick frontend mockup from trompometrie:
-    ![Frontend Mockup](../images/frontend_mockup.png)
+    ![Frontend Mockup](../images/screenshots/frontend_mockup.png)
 
 Next sprint due on 2nd, need to be done by reading week.
 * Would be good to be done by the Friday (February 28, 2025) so that we can get full marks.
