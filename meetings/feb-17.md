@@ -13,8 +13,9 @@ database.py:
 * Initialization for the database
 * Will create a new database if it's not there
 * Caution: passing True to force_reset in init_db will delete everything
-    * If you do need to delete something, just delete the database.db file that pops up
-    * It's only used for the Unit Test since with SQL, if you try to recreate a database, you get an error if the database still exists
+    * If you do need to delete something, just delete the database.db file that pops up. Warning do not do this as it will delete everything in the database. You can delete things individually by querying the database. Only delete the file if you know for sure you want to delete the entire database history. THIS IS PERMANENT.
+
+    * It's only used for the Unit Test since with SQL, if you try to recreate a database, you get an error if the database still exists because the IDs have unique constraints on them which means no two entries can have the same ID. You will not be permitted to add someone else with the same ID. (this will eventually need error messages so the admin can know what went wrong)
 
 api.py:
 * If anything to the structure of the tables needs to be modified, let Bran know and he'll modify it
