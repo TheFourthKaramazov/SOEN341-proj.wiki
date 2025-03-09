@@ -1,0 +1,1 @@
+Bran presented the website, the code, and the meeting minutes, comparing everything to the evaluation scheme. We received full marks for sprint 2.
