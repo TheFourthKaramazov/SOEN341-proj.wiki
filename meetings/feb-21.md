@@ -3,7 +3,7 @@ Lab meeting with TA - February 21, 2025
 We have the layout for our database done, all issues have been assigned to team members and can now be worked on.
 
 * Chose to go with SQLite (since we're not dealing with that many users)
-* Database init file, models are in theww models.py file
+* Database init file, models are in the models.py file
 
 
 Ta asked if we're using Django or any framework?
